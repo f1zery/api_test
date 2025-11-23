@@ -1,0 +1,22 @@
+{
+  "name": "arm-dispatcher",
+  "version": "1.0.0",
+  "description": "АРМ Диспетчера на Electron",
+  "main": "main.js",
+  "scripts": {
+    "start": "electron .",
+    "dev": "electron . --dev",
+    "build": "electron-builder",
+    "build:win": "electron-builder --win"
+  },
+  "keywords": ["electron", "dispatcher", "sip", "voip"],
+  "author": "Dispatcher Team",
+  "license": "MIT",
+  "devDependencies": {
+    "electron": "^22.0.0",
+    "electron-builder": "^24.0.0"
+  },
+  "dependencies": {
+    "sip.js": "^0.21.0"
+  }
+}
